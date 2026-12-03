@@ -28,7 +28,10 @@
     { "prefix": "SG", "label": "G車", "kind": "student" },
     { "prefix": "SH", "label": "H車", "kind": "student" },
     { "prefix": "SI", "label": "I車", "kind": "student" },
-    { "prefix": "SJ", "label": "J車", "kind": "student" }
+    { "prefix": "SJ", "label": "J車", "kind": "student" },
+     { "prefix": "SK", "label": "K車", "kind": "student" },
+     { "prefix": "SL", "label": "L車", "kind": "student" },
+     { "prefix": "SN", "label": "N車", "kind": "teacher" }
   ],
   "otherLabel": "其他"
 }
